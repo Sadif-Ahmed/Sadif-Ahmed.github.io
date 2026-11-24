@@ -287,7 +287,7 @@ a.mini-title:hover{color:var(--primary);}
 /* ── Home layout: profile column + main ── */
 .home-layout{max-width:1200px;margin:0 auto;padding:20px 28px 80px;display:grid;grid-template-columns:280px minmax(0,1fr);gap:56px;align-items:start;}
 .profile .avatar-ring{width:150px;height:150px;margin-bottom:18px;}
-.profile .tag{margin-bottom:12px;white-space:normal;}
+.profile .tag{margin-bottom:12px;}
 .profile .hero-name{font-size:2.3rem;margin-bottom:8px;}
 .profile .hero-role{font-size:.8rem;line-height:1.6;}
 .profile .hero-desc{font-size:.88rem;margin-bottom:20px;}

@@ -49,65 +49,6 @@
 
       <h2 class="section-label" style="margin:12px 0 16px">Peer-reviewed</h2>
 
-      <!-- Agentic Security Survey -->
-      <div class="card research-card reveal">
-        <h3 style="margin-bottom:10px">
-          A Survey on Agentic Security: Applications, Threats and Defenses
-        </h3>
-        <div class="meta-row">
-          <span class="badge badge-pub">✓ TMLR (accepted)</span>
-          <span class="tag">ICLR 2026 AIWILD Workshop (non-archival)</span>
-          <span class="badge badge-arx">arXiv</span>
-          <span class="tag" style="color:var(--text3)">Aug 2025 – Oct 2025</span>
-          <span class="tag tag-h">Independent Research</span>
-        </div>
-        <p class="contribution">
-          A survey of 274 papers on LLM-based agents in cybersecurity.
-          It organizes the field around three pillars: applications, threats and defenses.
-          It maps which defenses cover which attack classes.
-          It concludes that agentic systems are structurally fragile by default, so their defenses must span the full agent lifecycle.
-        </p>
-        <p class="supervisor">Asif Shahriar*, Md Nafiu Rahman*, <strong>Sadif Ahmed*</strong>, Farig Sadeque, Md Rizwan Parvez</p>
-        <div class="card-links">
-          <a href="https://openreview.net/pdf?id=Od4ZnAUv9T" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 OpenReview</a>
-          <a href="https://arxiv.org/abs/2510.06445" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
-        </div>
-      </div>
-
-      <!-- IssueGuard -->
-      <div class="card research-card reveal">
-        <h3 style="margin-bottom:10px">
-          IssueGuard: Real-Time Secret Leak Prevention Tool for GitHub Issue Reports
-        </h3>
-        <div class="meta-row">
-          <span class="badge badge-pub">✓ FSE 2026, Tool Demo Track</span>
-          <span class="badge badge-arx">arXiv</span>
-          <span class="tag" style="color:var(--text3)">Oct 2025 – Feb 2026</span>
-          <span class="tag tag-a">Undergraduate Thesis</span>
-        </div>
-        <p class="contribution">
-          IssueGuard is a Chrome extension that warns users about secrets in GitHub and GitLab issue reports as they type.
-          It extracts candidates with regular expressions and classifies them with a fine-tuned CodeBERT model, reaching an F1 score of 92.70%.
-          The average end-to-end latency is 198 ms.
-          In a user study with 50 participants, 40 (80%) rated their confidence in its detection as very high.
-        </p>
-        <div class="tags-row">
-          <span class="tag tag-p">Chrome Extension (MV3)</span>
-          <span class="tag tag-p">JavaScript</span>
-          <span class="tag tag-p">FastAPI</span>
-          <span class="tag tag-p">CodeBERT</span>
-          <span class="tag tag-p">PyTorch</span>
-          <span class="tag tag-p">FP16 Inference</span>
-          <span class="tag tag-p">LRU Cache</span>
-        </div>
-        <p class="supervisor">Md Nafiu Rahman*, <strong>Sadif Ahmed*</strong>, Zahin Wahab, Gias Uddin, Rifat Shahriyar</p>
-        <div class="card-links">
-          <a href="https://dl.acm.org/doi/10.1145/3803437.3806406" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 ACM Digital Library</a>
-          <a href="https://arxiv.org/abs/2602.08072" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
-          <a href="https://github.com/disa-lab/IssueGuard" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⌥ Code</a>
-        </div>
-      </div>
-
       <!-- Secret Leak Detection in Issue Reports -->
       <div class="card research-card reveal">
         <h3 style="margin-bottom:10px">
@@ -146,34 +87,37 @@
         </div>
       </div>
 
-      <!-- BanglaForge -->
+      <!-- IssueGuard -->
       <div class="card research-card reveal">
         <h3 style="margin-bottom:10px">
-          TeamB2B at BLP-2025 Task 2: BanglaForge: LLM Collaboration with Self-Refinement for Bangla Code Generation
+          IssueGuard: Real-Time Secret Leak Prevention Tool for GitHub Issue Reports
         </h3>
         <div class="meta-row">
-          <span class="badge badge-acc">✓ BLP-2025 Workshop, IJCNLP-AACL 2025</span>
+          <span class="badge badge-pub">✓ FSE 2026, Tool Demo Track</span>
           <span class="badge badge-arx">arXiv</span>
-          <span class="tag" style="color:var(--text3)">Aug 2025 – Sep 2025</span>
-          <span class="tag tag-h">Independent Research</span>
+          <span class="tag" style="color:var(--text3)">Oct 2025 – Feb 2026</span>
+          <span class="tag tag-a">Undergraduate Thesis</span>
         </div>
         <p class="contribution">
-          BanglaForge generates code from Bangla function descriptions, a low-resource setting with little annotated data.
-          A coder model writes a first solution with help from retrieved examples, and a reviewer model refines it using execution feedback.
-          The system reaches 84.00% Pass@1 on the BLP-2025 Bangla Code Generation benchmark.
+          IssueGuard is a Chrome extension that warns users about secrets in GitHub and GitLab issue reports as they type.
+          It extracts candidates with regular expressions and classifies them with a fine-tuned CodeBERT model, reaching an F1 score of 92.70%.
+          The average end-to-end latency is 198 ms.
+          In a user study with 50 participants, 40 (80%) rated their confidence in its detection as very high.
         </p>
         <div class="tags-row">
-          <span class="tag tag-p">Dual-LLM Architecture</span>
-          <span class="tag tag-p">Retrieval-Augmented Few-Shot</span>
-          <span class="tag tag-p">TF-IDF</span>
-          <span class="tag tag-p">LG EXAONE Deep 32B</span>
-          <span class="tag tag-p">Gemini-2.5-Pro</span>
+          <span class="tag tag-p">Chrome Extension (MV3)</span>
+          <span class="tag tag-p">JavaScript</span>
+          <span class="tag tag-p">FastAPI</span>
+          <span class="tag tag-p">CodeBERT</span>
+          <span class="tag tag-p">PyTorch</span>
+          <span class="tag tag-p">FP16 Inference</span>
+          <span class="tag tag-p">LRU Cache</span>
         </div>
-        <p class="supervisor">Mahir Labib Dihan, <strong>Sadif Ahmed</strong>, Md Nafiu Rahman</p>
+        <p class="supervisor">Md Nafiu Rahman*, <strong>Sadif Ahmed*</strong>, Zahin Wahab, Gias Uddin, Rifat Shahriyar</p>
         <div class="card-links">
-          <a href="https://aclanthology.org/2025.banglalp-1.66/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 ACL Anthology</a>
-          <a href="https://arxiv.org/abs/2512.19122" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
-          <a href="https://github.com/mahirlabibdihan/BanglaForge" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⌥ Code</a>
+          <a href="https://dl.acm.org/doi/10.1145/3803437.3806406" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 ACM Digital Library</a>
+          <a href="https://arxiv.org/abs/2602.08072" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
+          <a href="https://github.com/disa-lab/IssueGuard" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⌥ Code</a>
         </div>
       </div>
 
@@ -211,60 +155,63 @@
         </div>
       </div>
 
+      <!-- Agentic Security Survey -->
+      <div class="card research-card reveal">
+        <h3 style="margin-bottom:10px">
+          A Survey on Agentic Security: Applications, Threats and Defenses
+        </h3>
+        <div class="meta-row">
+          <span class="badge badge-pub">✓ TMLR (accepted)</span>
+          <span class="tag">ICLR 2026 AIWILD Workshop (non-archival)</span>
+          <span class="badge badge-arx">arXiv</span>
+          <span class="tag" style="color:var(--text3)">Aug 2025 – Oct 2025</span>
+          <span class="tag tag-h">Independent Research</span>
+        </div>
+        <p class="contribution">
+          A survey of 274 papers on LLM-based agents in cybersecurity.
+          It organizes the field around three pillars: applications, threats and defenses.
+          It maps which defenses cover which attack classes.
+          It concludes that agentic systems are structurally fragile by default, so their defenses must span the full agent lifecycle.
+        </p>
+        <p class="supervisor">Asif Shahriar*, Md Nafiu Rahman*, <strong>Sadif Ahmed*</strong>, Farig Sadeque, Md Rizwan Parvez</p>
+        <div class="card-links">
+          <a href="https://openreview.net/pdf?id=Od4ZnAUv9T" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 OpenReview</a>
+          <a href="https://arxiv.org/abs/2510.06445" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
+        </div>
+      </div>
+
+      <!-- BanglaForge -->
+      <div class="card research-card reveal">
+        <h3 style="margin-bottom:10px">
+          TeamB2B at BLP-2025 Task 2: BanglaForge: LLM Collaboration with Self-Refinement for Bangla Code Generation
+        </h3>
+        <div class="meta-row">
+          <span class="badge badge-acc">✓ BLP-2025 Workshop, IJCNLP-AACL 2025</span>
+          <span class="badge badge-arx">arXiv</span>
+          <span class="tag" style="color:var(--text3)">Aug 2025 – Sep 2025</span>
+          <span class="tag tag-h">Independent Research</span>
+        </div>
+        <p class="contribution">
+          BanglaForge generates code from Bangla function descriptions, a low-resource setting with little annotated data.
+          A coder model writes a first solution with help from retrieved examples, and a reviewer model refines it using execution feedback.
+          The system reaches 84.00% Pass@1 on the BLP-2025 Bangla Code Generation benchmark.
+        </p>
+        <div class="tags-row">
+          <span class="tag tag-p">Dual-LLM Architecture</span>
+          <span class="tag tag-p">Retrieval-Augmented Few-Shot</span>
+          <span class="tag tag-p">TF-IDF</span>
+          <span class="tag tag-p">LG EXAONE Deep 32B</span>
+          <span class="tag tag-p">Gemini-2.5-Pro</span>
+        </div>
+        <p class="supervisor">Mahir Labib Dihan, <strong>Sadif Ahmed</strong>, Md Nafiu Rahman</p>
+        <div class="card-links">
+          <a href="https://aclanthology.org/2025.banglalp-1.66/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 ACL Anthology</a>
+          <a href="https://arxiv.org/abs/2512.19122" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
+          <a href="https://github.com/mahirlabibdihan/BanglaForge" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⌥ Code</a>
+        </div>
+      </div>
+
       <h2 class="section-label" style="margin:48px 0 16px">Under review</h2>
-
-      <!-- When Modernization Breaks Working Code -->
-      <div class="card research-card reveal">
-        <h3 style="margin-bottom:10px">
-          When Modernization Breaks Working Code: A Single-File Study of LLMs on Legacy PHP
-        </h3>
-        <div class="meta-row">
-          <span class="tag">Under review, SANER 2027</span>
-          <span class="badge badge-arx">arXiv preprint</span>
-        </div>
-        <p class="contribution">
-          We ask five LLMs to modernize 100 WordPress 4.0 PHP files to PHP 8.3 without project context or execution feedback.
-          We check each output with 630 hidden behavioral checks and 511 Rector findings and compare it with the unchanged files and the rule-based tool Rector.
-          Untouched, 83 files pass every check, while the best LLM leaves only 59.
-          Each model breaks 32 to 51 working files and repairs at most 10, while Rector breaks 7 and repairs 6.
-        </p>
-        <div class="tags-row">
-          <span class="tag tag-p">PHP 8.3</span>
-          <span class="tag tag-p">WordPress</span>
-          <span class="tag tag-p">Rector</span>
-        </div>
-        <p class="supervisor">Afridi Mahmud, Abid Hasan Khondaker, <strong>Sadif Ahmed</strong>, Md Nafiu Rahman, Rifat Shahriyar</p>
-        <div class="card-links">
-          <a href="https://arxiv.org/abs/2610.40269" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
-        </div>
-      </div>
-
-      <!-- Ignored, Not Refused -->
-      <div class="card research-card reveal">
-        <h3 style="margin-bottom:10px">
-          Ignored, Not Refused: What Low Prompt-Injection Success Rates Hide in Small Tool-Using Agents
-        </h3>
-        <div class="meta-row">
-          <span class="tag">Under review, ACL Rolling Review (October 2026)</span>
-          <span class="badge badge-arx">arXiv preprint</span>
-          <span class="tag tag-h">Supervised Research</span>
-        </div>
-        <p class="contribution">
-          Attack success rate (ASR), the usual metric for indirect prompt injection, counts every failed attack as a successful defense.
-          We audit 33,000 trajectories from eleven open-weight agents (2B to 14B parameters) on InjecAgent and AgentDojo and find that most failed attacks are ignored, not refused.
-          Changing only the system prompt moves InjecAgent ASR from 0.2% to 43% with the same weights.
-          In 21.7% of AgentDojo episodes the agent stays safe but does not finish the user's task, so we argue evaluations should report how attacks fail and whether the task gets done.
-        </p>
-        <div class="tags-row">
-          <span class="tag tag-p">Prompt Injection</span>
-          <span class="tag tag-p">InjecAgent</span>
-          <span class="tag tag-p">AgentDojo</span>
-        </div>
-        <p class="supervisor">Farhan Zarif, Kazi Shahid Ahmed Galib, Synthia Akter Promi, Shabnam Sharmin Tarin, Ariyan Hossain, <strong>Sadif Ahmed</strong>, Farig Sadeque</p>
-        <div class="card-links">
-          <a href="https://arxiv.org/abs/2610.23254" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
-        </div>
-      </div>
 
       <!-- Seeing Through the Forgery -->
       <div class="card research-card reveal">
@@ -321,6 +268,58 @@
         <p class="supervisor">Asif Shahriar*, Md Nafiu Rahman*, <strong>Sadif Ahmed*</strong>, Farig Sadeque, Md Rizwan Parvez</p>
         <div class="card-links">
           <a href="https://arxiv.org/abs/2609.32915" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
+        </div>
+      </div>
+
+      <!-- When Modernization Breaks Working Code -->
+      <div class="card research-card reveal">
+        <h3 style="margin-bottom:10px">
+          When Modernization Breaks Working Code: A Single-File Study of LLMs on Legacy PHP
+        </h3>
+        <div class="meta-row">
+          <span class="tag">Under review, SANER 2027</span>
+          <span class="badge badge-arx">arXiv preprint</span>
+        </div>
+        <p class="contribution">
+          We ask five LLMs to modernize 100 WordPress 4.0 PHP files to PHP 8.3 without project context or execution feedback.
+          We check each output with 630 hidden behavioral checks and 511 Rector findings and compare it with the unchanged files and the rule-based tool Rector.
+          Untouched, 83 files pass every check, while the best LLM leaves only 59.
+          Each model breaks 32 to 51 working files and repairs at most 10, while Rector breaks 7 and repairs 6.
+        </p>
+        <div class="tags-row">
+          <span class="tag tag-p">PHP 8.3</span>
+          <span class="tag tag-p">WordPress</span>
+          <span class="tag tag-p">Rector</span>
+        </div>
+        <p class="supervisor">Afridi Mahmud, Abid Hasan Khondaker, <strong>Sadif Ahmed</strong>, Md Nafiu Rahman, Rifat Shahriyar</p>
+        <div class="card-links">
+          <a href="https://arxiv.org/abs/2610.40269" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
+        </div>
+      </div>
+
+      <!-- Ignored, Not Refused -->
+      <div class="card research-card reveal">
+        <h3 style="margin-bottom:10px">
+          Ignored, Not Refused: What Low Prompt-Injection Success Rates Hide in Small Tool-Using Agents
+        </h3>
+        <div class="meta-row">
+          <span class="tag">Under review, ACL Rolling Review (October 2026)</span>
+          <span class="badge badge-arx">arXiv preprint</span>
+        </div>
+        <p class="contribution">
+          Attack success rate (ASR), the usual metric for indirect prompt injection, counts every failed attack as a successful defense.
+          We audit 33,000 trajectories from eleven open-weight agents (2B to 14B parameters) on InjecAgent and AgentDojo and find that most failed attacks are ignored, not refused.
+          Changing only the system prompt moves InjecAgent ASR from 0.2% to 43% with the same weights.
+          In 21.7% of AgentDojo episodes the agent stays safe but does not finish the user's task, so we argue evaluations should report how attacks fail and whether the task gets done.
+        </p>
+        <div class="tags-row">
+          <span class="tag tag-p">Prompt Injection</span>
+          <span class="tag tag-p">InjecAgent</span>
+          <span class="tag tag-p">AgentDojo</span>
+        </div>
+        <p class="supervisor">Farhan Zarif, Kazi Shahid Ahmed Galib, Synthia Akter Promi, Shabnam Sharmin Tarin, Ariyan Hossain, <strong>Sadif Ahmed</strong>, Farig Sadeque</p>
+        <div class="card-links">
+          <a href="https://arxiv.org/abs/2610.23254" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔗 arXiv</a>
         </div>
       </div>
       <p class="supervisor" style="margin-top:16px">* Equal contribution</p>

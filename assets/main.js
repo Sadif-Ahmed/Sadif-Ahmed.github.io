@@ -54,6 +54,19 @@
     revealEls.forEach((el) => observer.observe(el));
   }
 
+  document.querySelectorAll('.cite-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const bib = btn.closest('.card').querySelector('.bibtex').textContent;
+      try {
+        await navigator.clipboard.writeText(bib);
+        btn.textContent = '✓ BibTeX copied';
+      } catch {
+        btn.textContent = 'Copy failed';
+      }
+      setTimeout(() => { btn.textContent = '❝ Cite'; }, 1800);
+    });
+  });
+
   const yearEl = document.getElementById('cur-year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 })();
